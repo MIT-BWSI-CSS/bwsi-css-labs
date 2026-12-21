@@ -43,7 +43,7 @@ def get_number(prompt):
             return float(input(prompt))
         except ValueError:
             print("Invalid number, try again.")
-            
+
 def main():
     
     print(f"===== Simple Calculator =====")
